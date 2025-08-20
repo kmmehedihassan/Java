@@ -1,0 +1,158 @@
+{
+  "shortcuts": {
+    "main_method": {
+      "prefix": "main",
+      "body": [
+        "public static void main(String[] args) {",
+        "    $1",
+        "}"
+      ],
+      "description": "Generates the main method in Java"
+    },
+    "print_statement": {
+      "prefix": "sout",
+      "body": [
+        "System.out.println($1);"
+      ],
+      "description": "Generates a System.out.println statement"
+    },
+    "for_loop": {
+      "prefix": "for",
+      "body": [
+        "for (int i = 0; i < $1; i++) {",
+        "    $2",
+        "}"
+      ],
+      "description": "Generates a basic for-loop"
+    },
+    "foreach_loop": {
+      "prefix": "foreach",
+      "body": [
+        "for (${1:Type} ${2:var} : ${3:collection}) {",
+        "    $4",
+        "}"
+      ],
+      "description": "Generates a for-each loop"
+    },
+    "while_loop": {
+      "prefix": "while",
+      "body": [
+        "while ($1) {",
+        "    $2",
+        "}"
+      ],
+      "description": "Generates a while loop"
+    },
+    "do_while_loop": {
+      "prefix": "dowhile",
+      "body": [
+        "do {",
+        "    $1",
+        "} while ($2);"
+      ],
+      "description": "Generates a do-while loop"
+    },
+    "if_statement": {
+      "prefix": "if",
+      "body": [
+        "if ($1) {",
+        "    $2",
+        "}"
+      ],
+      "description": "Generates an if statement"
+    },
+    "if_else_statement": {
+      "prefix": "ifelse",
+      "body": [
+        "if ($1) {",
+        "    $2",
+        "} else {",
+        "    $3",
+        "}"
+      ],
+      "description": "Generates an if-else statement"
+    },
+    "switch_case": {
+      "prefix": "switch",
+      "body": [
+        "switch ($1) {",
+        "    case $2:",
+        "        $3",
+        "        break;",
+        "    default:",
+        "        $4",
+        "}"
+      ],
+      "description": "Generates a switch case statement"
+    },
+    "try_catch": {
+      "prefix": "trycatch",
+      "body": [
+        "try {",
+        "    $1",
+        "} catch (${2:Exception} e) {",
+        "    e.printStackTrace();",
+        "}"
+      ],
+      "description": "Generates a try-catch block"
+    },
+    "try_catch_finally": {
+      "prefix": "trycatchfinally",
+      "body": [
+        "try {",
+        "    $1",
+        "} catch (${2:Exception} e) {",
+        "    e.printStackTrace();",
+        "} finally {",
+        "    $3",
+        "}"
+      ],
+      "description": "Generates a try-catch-finally block"
+    },
+    "class_declaration": {
+      "prefix": "class",
+      "body": [
+        "public class ${1:ClassName} {",
+        "    $2",
+        "}"
+      ],
+      "description": "Generates a basic Java class"
+    },
+    "method_declaration": {
+      "prefix": "method",
+      "body": [
+        "public ${1:void} ${2:methodName}(${3}) {",
+        "    $4",
+        "}"
+      ],
+      "description": "Generates a basic method"
+    },
+    "getter_method": {
+      "prefix": "getter",
+      "body": [
+        "public ${1:Type} get${2:Variable}() {",
+        "    return ${3:variable};",
+        "}"
+      ],
+      "description": "Generates a getter method"
+    },
+    "setter_method": {
+      "prefix": "setter",
+      "body": [
+        "public void set${1:Variable}(${2:Type} ${3:variable}) {",
+        "    this.${3:variable} = ${3:variable};",
+        "}"
+      ],
+      "description": "Generates a setter method"
+    },
+    "constructor": {
+      "prefix": "constructor",
+      "body": [
+        "public ${1:ClassName}(${2:parameters}) {",
+        "    $3",
+        "}"
+      ],
+      "description": "Generates a constructor"
+    }
+  }
+}
